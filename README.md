@@ -2,7 +2,7 @@
 
 [中文版本](./README.cn.md)
 
-A terminal graph editor with infinite canvas and vim like editing experience.
+A terminal graph editor with infinite canvas and vim like editing experience.  终端图编辑器，有无限画布和Vim操作体验。
 
 [![x-cmd/install — graph-tui Code Quality Monitoring Repo Card](https://x-cmd.com/repo-card/graph-tui.svg)](https://x-cmd.com/install/graph-tui)
 
@@ -37,7 +37,7 @@ Total: **43,602** lines of code across **68** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 29 · **Forks**: 0 · **Open issues**: 0 · **Contributors**: 1
+- **Stars**: 30 · **Forks**: 0 · **Open issues**: 0 · **Contributors**: 1
 
 ## Totals (cumulative)
 
@@ -47,12 +47,12 @@ Total: **43,602** lines of code across **68** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-04 | 20 | 0 | 0 | 0 | 0 | 124 |
-| last60d | 2026-10-05 | 28 | 0 | 0 | 0 | 0 | 224 |
-| 90d | 2026-09-05 | 28 | 0 | 0 | 0 | 0 | 224 |
-| last180d | 2026-06-07 | 28 | 0 | 0 | 0 | 0 | 224 |
-| 360d | 2025-12-09 | 28 | 0 | 0 | 0 | 0 | 224 |
-| last720d | 2024-12-14 | 28 | 0 | 0 | 0 | 0 | 224 |
+| 30d | 2026-11-05 | 16 | 0 | 0 | 0 | 0 | 124 |
+| last60d | 2026-10-06 | 28 | 0 | 0 | 0 | 0 | 224 |
+| 90d | 2026-09-06 | 28 | 0 | 0 | 0 | 0 | 224 |
+| last180d | 2026-06-08 | 28 | 0 | 0 | 0 | 0 | 224 |
+| 360d | 2025-12-10 | 28 | 0 | 0 | 0 | 0 | 224 |
+| last720d | 2024-12-15 | 28 | 0 | 0 | 0 | 0 | 224 |
 
 ## Release assets
 
@@ -78,4 +78,4 @@ Install metadata for graph-tui lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261204.yml` · 2026-12-04T01:39:45Z._
+_Snapshot: `data/card/261205.yml` · 2026-12-05T09:12:29Z._
