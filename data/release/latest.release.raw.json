@@ -247,7 +247,7 @@
       "state": "uploaded",
       "size": 1071514,
       "digest": "sha256:faadb71b88760b4d35635db39781abcc9aa542ae12d0157c8dcc52d868e346b4",
-      "download_count": 2,
+      "download_count": 3,
       "created_at": "2026-12-03T17:23:35Z",
       "updated_at": "2026-12-03T17:23:36Z",
       "browser_download_url": "https://github.com/mixsoulgithub/graph-tui/releases/download/v0.22.0/graph-tui-x86_64-pc-windows-msvc.zip"
@@ -319,7 +319,7 @@
       "state": "uploaded",
       "size": 1112694,
       "digest": "sha256:3cf3e325ea86e3a738fb85870418dfc8e0cdbbf70054a8b0d6fe884d823cd42b",
-      "download_count": 10,
+      "download_count": 11,
       "created_at": "2026-12-03T17:22:24Z",
       "updated_at": "2026-12-03T17:22:25Z",
       "browser_download_url": "https://github.com/mixsoulgithub/graph-tui/releases/download/v0.22.0/graph-tui-x86_64-unknown-linux-gnu.tar.gz"
@@ -355,7 +355,7 @@
       "state": "uploaded",
       "size": 109,
       "digest": "sha256:72a2422afbb86798307b305cd514ed65ce809435befeb22a871e1e30fa69e9ee",
-      "download_count": 1,
+      "download_count": 2,
       "created_at": "2026-12-03T17:23:41Z",
       "updated_at": "2026-12-03T17:23:42Z",
       "browser_download_url": "https://github.com/mixsoulgithub/graph-tui/releases/download/v0.22.0/graph-tui-x86_64-unknown-linux-musl.sha256"
@@ -391,7 +391,7 @@
       "state": "uploaded",
       "size": 1168517,
       "digest": "sha256:6941ded8b2fba93bafe13713b08d6213b10bc61996c58af55e49b3245b86b371",
-      "download_count": 1,
+      "download_count": 3,
       "created_at": "2026-12-03T17:23:41Z",
       "updated_at": "2026-12-03T17:23:42Z",
       "browser_download_url": "https://github.com/mixsoulgithub/graph-tui/releases/download/v0.22.0/graph-tui-x86_64-unknown-linux-musl.tar.gz"
