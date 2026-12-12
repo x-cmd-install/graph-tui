@@ -37,7 +37,7 @@ Total: **43,602** lines of code across **68** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 35 · **Forks**: 0 · **Open issues**: 0 · **Contributors**: 1
+- **Stars**: 36 · **Forks**: 0 · **Open issues**: 0 · **Contributors**: 1
 
 ## Totals (cumulative)
 
@@ -47,12 +47,12 @@ Total: **43,602** lines of code across **68** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-11 | 9 | 0 | 0 | 0 | 0 | 51 |
-| last60d | 2026-10-12 | 28 | 0 | 0 | 0 | 0 | 224 |
-| 90d | 2026-09-12 | 28 | 0 | 0 | 0 | 0 | 224 |
-| last180d | 2026-06-14 | 28 | 0 | 0 | 0 | 0 | 224 |
-| 360d | 2025-12-16 | 28 | 0 | 0 | 0 | 0 | 224 |
-| last720d | 2024-12-21 | 28 | 0 | 0 | 0 | 0 | 224 |
+| 30d | 2026-11-12 | 9 | 0 | 0 | 0 | 0 | 51 |
+| last60d | 2026-10-13 | 28 | 0 | 0 | 0 | 0 | 224 |
+| 90d | 2026-09-13 | 28 | 0 | 0 | 0 | 0 | 224 |
+| last180d | 2026-06-15 | 28 | 0 | 0 | 0 | 0 | 224 |
+| 360d | 2025-12-17 | 28 | 0 | 0 | 0 | 0 | 224 |
+| last720d | 2024-12-22 | 28 | 0 | 0 | 0 | 0 | 224 |
 
 ## Release assets
 
@@ -78,4 +78,4 @@ Install metadata for graph-tui lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261211.yml` · 2026-12-11T16:59:58Z._
+_Snapshot: `data/card/261212.yml` · 2026-12-12T15:14:16Z._
