@@ -247,7 +247,7 @@
       "state": "uploaded",
       "size": 1117926,
       "digest": "sha256:57654dae93e86ae0a0445d4db4c9dfc71119935ee0f8a2cab78f6a0b7178b9f9",
-      "download_count": 14,
+      "download_count": 15,
       "created_at": "2026-12-16T16:19:01Z",
       "updated_at": "2026-12-16T16:19:02Z",
       "browser_download_url": "https://github.com/mixsoulgithub/graph-tui/releases/download/v0.23.0/graph-tui-x86_64-unknown-linux-gnu.tar.gz"
@@ -319,7 +319,7 @@
       "state": "uploaded",
       "size": 1173196,
       "digest": "sha256:512e164bbe2c2f532311b8184338dd69a5afe2bfd493d9f39d0075499382310a",
-      "download_count": 3,
+      "download_count": 4,
       "created_at": "2026-12-16T16:20:30Z",
       "updated_at": "2026-12-16T16:20:30Z",
       "browser_download_url": "https://github.com/mixsoulgithub/graph-tui/releases/download/v0.23.0/graph-tui-x86_64-unknown-linux-musl.tar.gz"
